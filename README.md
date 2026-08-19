@@ -1,34 +1,12 @@
-[![progress-banner](https://backend.codecrafters.io/progress/shell/63bd3c4e-25ba-4e42-999b-5013f1999974)](https://app.codecrafters.io/users/JansenMitchell?r=2qF)
+Hi,
 
-This is a starting point for Python solutions to the
-["Build Your Own Shell" Challenge](https://app.codecrafters.io/courses/shell/overview).
+I hope you're doing well.
 
-In this challenge, you'll build your own POSIX compliant shell that's capable of
-interpreting shell commands, running external programs and builtin commands like
-cd, pwd, echo and more. Along the way, you'll learn about shell command parsing,
-REPLs, builtin commands, and more.
+I'd like to schedule a brief call to discuss a potential project collaboration. If you're interested, please feel free to book a time that works for you using the link below:
 
-**Note**: If you're viewing this repo on GitHub, head over to
-[codecrafters.io](https://codecrafters.io) to try the challenge.
+Book a meeting: https://calendly.com/charljustineompoc/interview
 
-# Passing the first stage
+I look forward to connecting with you.
 
-The entry point for your `shell` implementation is in `app/main.py`. Study and
-uncomment the relevant code, then run the command below to execute the tests on
-our servers:
-
-```sh
-codecrafters submit
-```
-
-Time to move on to the next stage!
-
-# Stage 2 & beyond
-
-Note: This section is for stages 2 and beyond.
-
-1. Ensure you have `uv` installed locally
-1. Run `./your_program.sh` to run your program, which is implemented in
-   `app/main.py`.
-1. Run `codecrafters submit` to submit your solution to CodeCrafters. Test
-   output will be streamed to your terminal.
+Best regards,
+Charl
